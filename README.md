@@ -1,17 +1,15 @@
 # Sol Siege Bot
 
-Automated bot for the Sol Siege browser game with built-in Tesseract OCR for captcha solving and stealth features.
+Bot for Sol Siege browser game with OCR for captcha solving.
 
 ## Features
 
-- **Stealth Logging**: All logs stored in localStorage instead of console to avoid detection
-- **Realistic Click Simulation**: Random click positions with full mouse event chain
-- **Smart Equipment Management**: 
-  - Auto-equips best items when Wave < 1940
-  - Auto-equips worst Lv.0 locked items when Wave >= 2100
-- **Built-in OCR**: Tesseract.js embedded as Base64 for captcha solving
-- **Random Delays**: Jitter timing (±30%) to mimic human behavior
-- **State Persistence**: Saves bot state in localStorage
+- Logs stored in localStorage (not console)
+- Random click positions
+- Auto equipment management based on wave number
+- Tesseract.js for captcha solving
+- Random delays between actions
+- State saved in localStorage
 
 ## Installation
 
@@ -49,19 +47,19 @@ clearLogs()
 
 ## How It Works
 
-The bot monitors game stats (Floor, Room, Wave) and automatically:
+Bot monitors game stats (Floor, Room, Wave) and:
 - Opens inventory
-- Clicks "EQUIP BEST" or selects worst Lv.0 items based on Wave number
-- Handles equipment buttons with realistic delays
-- Logs all actions to localStorage for stealth
+- Clicks "EQUIP BEST" or selects worst Lv.0 items based on wave
+- Handles equipment buttons with delays
+- Logs actions to localStorage
 
 ## Technical Details
 
-- **OCR Engine**: Tesseract.js (embedded as Base64)
-- **Click Simulation**: Full MouseEvent chain with random offsets
-- **Timing**: 3-3.5 second intervals with random jitter
-- **Storage**: localStorage for logs and state persistence
-- **Detection Avoidance**: No console output during normal operation
+- OCR: Tesseract.js (embedded as Base64)
+- Click simulation with random offsets
+- 3-3.5 second intervals with jitter
+- localStorage for logs and state
+- No console output during operation
 
 ## Stack
 
@@ -72,4 +70,4 @@ The bot monitors game stats (Floor, Room, Wave) and automatically:
 
 ## Disclaimer
 
-This bot is for educational purposes only. Use at your own risk.
+For educational purposes. Use at your own risk.
